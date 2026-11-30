@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Force One Sports</title>
+
+    <link rel="stylesheet" href="./favoritos.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header id="topo">
+
+        <nav class="navegacao">
+
+             <a href="../home/home.html" class="logo-link" aria-label="Ir para a página inicial">
+             <img src="./img/logo.png" alt="logo">
+             </a>
+             
+            <div class="pesquisa">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <p>Buscar...</p>
+            </div>
+
+            <div class="icones">
+                <i class="fa-solid fa-heart coracao"></i>
+                <i class="fa-solid fa-cart-shopping carrinho"></i>
+                <i class="fa-solid fa-user usuario"></i>
+            </div>
+
+            <div class="categorias">
+
+                <div class="categoria" id="cat-roupas">
+                    <h3>Roupas</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+                </div>
+
+                <div class="categoria" id="cat-sapatos">
+                    <h3>Sapatos</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+                </div>
+
+                <div class="categoria" id="cat-acessorios">
+                    <h3>Acessórios</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+                </div>
+
+                <div class="categoria" id="cat-equipamentos">
+                    <h3>Equipamentos</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+                </div>
+
+            </div>
+
+            <i class="fa-solid fa-bars menu"></i>
+
+         
+
+        </nav>
+
+    </header>
+
+    <aside class="menu-lateral" id="menu-lateral">
+
+        <button class="fechar-menu" id="fechar-menu">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="usuario-menu">
+            <i class="fa-solid fa-user"></i>
+            <span>Olá, faça seu login!</span>
+        </div>
+
+        <nav class="opcoes-menu">
+
+            <a href="../perfil/perfil.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Meu perfil
+            </a>
+
+            <a href="../meus pedidos/pedidos.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Meus pedidos
+            </a>
+
+            <a href="../endereços/enderecos.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Meus endereços
+            </a>
+
+            <a href="../favoritos/favoritos.html">
+               <i class="fa-solid fa-chevron-down"></i>
+               Favoritos
+            </a>
+
+            <a href="../carrinho/carrinho.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Carrinho
+            </a>
+
+            <a href="../contato/contato.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Contato
+            </a>
+
+        </nav>
+
+    
+        <div class="ajuda-menu">
+
+            <a href="../contato/contato.html">
+                <i class="fa-solid fa-circle-question"></i>
+                Ajuda
+            </a>
+
+            <a href="../index.html" id="sair-menu">
+               <i class="fa-solid fa-circle-arrow-right"></i>
+               Sair
+            </a>
+
+        </div>
+
+    </aside>
+
+    <section id="favoritos">
+ 
+        <i class="fa-solid fa-heart coracao-maior"></i>
+        <h1 class="titulo-pagina">Favoritos</h1>
+ 
+    </section>
+
+    <section id="produtos">
+ 
+        <div class="produto" id="produto-jaqueta-masculina">
+ 
+            <img src="./img/jaqueta.JPG" alt="jaqueta" class="foto-produto" id="foto-jaqueta-masculina">
+            <h3 class="nome-produto">Jaqueta Puffer Masc.</h3>
+ 
+            <div class="opcoes-produto">
+ 
+                <div class="opcao">
+                    <span class="rotulo">Tamanho:</span>
+                    <div class="tamanho">M</div>
+                </div>
+ 
+                <div class="opcao">
+                    <span class="rotulo">Cor:</span>
+                    <div class="cor cor-azul"></div>
+                </div>
+ 
+            </div>
+ 
+            <h3 class="preco">R$179,80</h3>
+
+            <button class="btn-favorito">Adicionar ao Carrinho</button>
+ 
+        </div>
+
+        
+        <div class="produto" id="produto-jaqueta-feminina-2">
+ 
+            <img src="./img/feminina.JPG" alt="jaqueta feminina" class="foto-produto" id="foto-jaqueta-feminina-2">
+            <h3 class="nome-produto">Jaqueta SlimFit Fem.</h3>
+ 
+            <div class="opcoes-produto">
+ 
+                <div class="opcao">
+                    <span class="rotulo">Tamanho:</span>
+                    <div class="tamanho">PP</div>
+                </div>
+ 
+                <div class="opcao">
+                    <span class="rotulo">Cor:</span>
+                    <div class="cor cor-preto"></div>
+                </div>
+ 
+            </div>
+ 
+            <h3 class="preco">R$79,90</h3>
+
+            <button class="btn-favorito">Adicionar ao Carrinho</button>
+ 
+        </div>
+ 
+        <div class="produto" id="produto-garrafa">
+ 
+            <img src="./img/garrafa.JPG" alt="garrafa" class="foto-produto" id="foto-garrafa">
+            <h3 class="nome-produto">Garrafa Térmica</h3>
+ 
+            <div class="opcoes-produto">
+ 
+                <div class="opcao">
+                    <span class="capacidade">550ml</span>
+                </div>
+ 
+                <div class="opcao">
+                    <span class="rotulo">Cor:</span>
+                    <div class="cor cor-verde"></div>
+                </div>
+ 
+            </div>
+ 
+            <h3 class="preco">R$54,95</h3>
+
+            <button class="btn-favorito">Adicionar ao Carrinho</button>
+ 
+        </div>
+ 
+    </section>
+ 
+    <section class="gostar" id="sugestoes">
+ 
+        <h2 class="titulo-sugestoes">Produtos que você pode gostar:</h2>
+ 
+        <div class="catalogo">
+ 
+            <div class="card" id="card-moletom">
+ 
+                <i class="fa-regular fa-heart coracao-card"></i>
+                <img src="./img/moletom.JPG" alt="moletom" class="foto-card">
+ 
+                <h3 class="nome-card">Moletom Fem.</h3>
+ 
+                <div class="avaliacao">
+                    <i class="fa-solid fa-star estrela"></i>
+                    <i class="fa-solid fa-star estrela"></i>
+                    <i class="fa-solid fa-star estrela"></i>
+                    <i class="fa-solid fa-star estrela"></i>
+                    <i class="fa-solid fa-star estrela"></i>
+                </div>
+ 
+                <p class="preco-card">R$69,99</p>
+                <button class="btn-carrinho">Adicionar ao Carrinho</button>
+ 
+            </div>
+ 
+            <div class="card" id="card-fila">
+ 
+                <i class="fa-regular fa-heart coracao-card"></i>
+                <img src="./img/fila.JPG" alt="jaqueta fila" class="foto-card">
+ 
+                <h3 class="nome-card">Jaqueta Fila Masc.</h3>
+ 
+                <div class="avaliacao">
+                    <i class="fa-solid fa-star estrela"></i>
+                    <i class="fa-solid fa-star estrela"></i>
+                    <i class="fa-solid fa-star estrela"></i>
+                    <i class="fa-solid fa-star estrela"></i>
+                    <i class="fa-solid fa-star estrela"></i>
+                </div>
+ 
+                <p class="preco-card">R$89,90</p>
+                <button class="btn-carrinho">Adicionar ao Carrinho</button>
+ 
+            </div>
+ 
+            <div class="card" id="card-fone">
+ 
+                <i class="fa-regular fa-heart coracao-card"></i>
+                <img src="./img/fone.JPG" alt="fone" class="foto-card">
+ 
+                <h3 class="nome-card">Fone Bluetooth Redmi</h3>
+ 
+                <div class="avaliacao">
+                    <i class="fa-solid fa-star estrela"></i>
+                    <i class="fa-solid fa-star estrela"></i>
+                    <i class="fa-solid fa-star estrela"></i>
+                    <i class="fa-solid fa-star estrela"></i>
+                    <i class="fa-solid fa-star estrela"></i>
+                </div>
+ 
+                <p class="preco-card">R$310,95</p>
+                <button class="btn-carrinho">Adicionar ao Carrinho</button>
+ 
+            </div>
+ 
+        </div>
+ 
+    </section>
+ 
+    <footer id="rodape-site">
+ 
+        <div class="rodape">
+ 
+            <div class="atendimento">
+ 
+                <h2 class="titulo-atendimento">Central de atendimento:</h2>
+                <button class="btn-duvidas">Tire suas dúvidas</button>
+ 
+                <h2 class="titulo-atendimento">Central de vendas:</h2>
+                <p class="telefone">(11) 3028-5355</p>
+ 
+            </div>
+ 
+            <div class="redes-sociais">
+                <i class="fa-brands fa-instagram rede instagram"></i>
+                <i class="fa-brands fa-twitter rede twitter"></i>
+                <i class="fa-brands fa-facebook-f rede facebook"></i>
+                <i class="fa-brands fa-tiktok rede tiktok"></i>
+            </div>
+ 
+            <div class="aplicativo">
+ 
+                <i class="fa-solid fa-mobile-screen-button icone-app"></i>
+ 
+                <div class="texto-app">
+                    <h2>App Force One Sports</h2>
+                    <p>Conheça as vantagens</p>
+                </div>
+ 
+            </div>
+ 
+        </div>
+ 
+        <div class="direitos">
+            <p>© Force One Sports 2026</p>
+        </div>
+ 
+    </footer>
+ 
+    <script src="./favoritos.js"></script>
+ 
+</body>
+ 
+</html>
+ 
