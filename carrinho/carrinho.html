@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carrinho | Force One Sports</title>
+
+    <link rel="stylesheet" href="./carrinho.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header id="topo">
+
+        <nav class="navegacao">
+
+            <a href="../home/home.html" class="logo-link" aria-label="Ir para a página inicial">
+            <img src="./img/logo.png" alt="logo">
+            </a>
+
+            <form class="pesquisa" id="form-pesquisa" role="search" autocomplete="off">
+                <button type="submit" class="btn-pesquisa" aria-label="Pesquisar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <input type="search" id="campo-pesquisa" placeholder="Buscar..." aria-label="Buscar produtos">
+            </form>
+
+            <div class="icones">
+                <a href="../favoritos/favoritos.html" aria-label="Favoritos">
+                    <i class="fa-solid fa-heart coracao"></i>
+                </a>
+                <a href="../carrinho/carrinho.html" aria-label="Carrinho">
+                    <i class="fa-solid fa-cart-shopping carrinho"></i>
+                </a>
+                <a href="../perfil/perfil.html" aria-label="Meu perfil">
+                    <i class="fa-solid fa-user usuario"></i>
+                </a>
+            </div>
+
+            <div class="categorias">
+
+                <div class="categoria" id="cat-roupas" tabindex="0">
+                    <h3>Roupas</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+
+                    <ul class="submenu">
+                        <li><a href="#">Camisetas</a></li>
+                        <li><a href="#">Blusas</a></li>
+                        <li><a href="#">Calças</a></li>
+                        <li><a href="#">Shorts</a></li>
+                        <li><a href="#">Jaquetas</a></li>
+                    </ul>
+                </div>
+
+                <div class="categoria" id="cat-sapatos" tabindex="0">
+                    <h3>Sapatos</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+
+                    <ul class="submenu">
+                        <li><a href="#">Tênis</a></li>
+                        <li><a href="#">Chuteiras</a></li>
+                        <li><a href="#">Sandálias</a></li>
+                        <li><a href="#">Botas</a></li>
+                    </ul>
+                </div>
+
+                <div class="categoria" id="cat-acessorios" tabindex="0">
+                    <h3>Acessórios</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+
+                    <ul class="submenu">
+                        <li><a href="#">Bonés</a></li>
+                        <li><a href="#">Mochilas</a></li>
+                        <li><a href="#">Meias</a></li>
+                        <li><a href="#">Luvas</a></li>
+                    </ul>
+                </div>
+
+                <div class="categoria" id="cat-equipamentos" tabindex="0">
+                    <h3>Equipamentos</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+
+                    <ul class="submenu">
+                        <li><a href="#">Bolas</a></li>
+                        <li><a href="#">Garrafas</a></li>
+                        <li><a href="#">Caneleiras</a></li>
+                        <li><a href="#">Halteres</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <i class="fa-solid fa-bars menu"></i>
+
+        </nav>
+
+    </header>
+
+    <aside class="menu-lateral" id="menu-lateral">
+
+        <button class="fechar-menu" id="fechar-menu">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="usuario-menu">
+            <i class="fa-solid fa-user"></i>
+            <span>Olá, faça seu login!</span>
+        </div>
+
+        <nav class="opcoes-menu">
+
+            <a href="../perfil/perfil.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Meu perfil
+            </a>
+
+            <a href="../meus pedidos/pedidos.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Meus pedidos
+            </a>
+
+            <a href="../endereços/enderecos.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Meus endereços
+            </a>
+
+            <a href="../favoritos/favoritos.html">
+               <i class="fa-solid fa-chevron-down"></i>
+               Favoritos
+            </a>
+
+            <a href="../carrinho/carrinho.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Carrinho
+            </a>
+
+            <a href="../contato/contato.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Contato
+            </a>
+
+        </nav>
+
+
+        <div class="ajuda-menu">
+
+            <a href="../contato/contato.html">
+                <i class="fa-solid fa-circle-question"></i>
+                Ajuda
+            </a>
+
+            <a href="../index.html" id="sair-menu">
+               <i class="fa-solid fa-circle-arrow-right"></i>
+               Sair
+            </a>
+
+        </div>
+
+    </aside>
+
+    <section id="carrinho">
+
+        <i class="fa-solid fa-cart-shopping carrinho-maior"></i>
+        <h1 class="titulo-pagina">Carrinho</h1>
+
+    </section>
+
+
+    <!-- CONTEÚDO DO CARRINHO -->
+
+    <section class="conteudo-carrinho">
+
+        <!-- Produtos adicionados (montados pelo carrinho.js) -->
+        <div class="lista-carrinho" id="lista-carrinho"></div>
+
+
+        <!-- RESUMO DA COMPRA -->
+
+        <aside class="resumo-compra">
+
+            <div class="subtotal">
+
+                <h3 id="subtotal-titulo">Subtotal (0 itens)</h3>
+                <h3 id="subtotal-valor">R$ 0,00</h3>
+
+            </div>
+
+            <!-- itens do resumo, com botão de excluir (montados pelo carrinho.js) -->
+            <div id="resumo-itens"></div>
+
+            <!-- FRETE -->
+
+            <form class="frete" id="form-frete" autocomplete="off" novalidate>
+
+                <label for="cep">Calcular frete:</label>
+
+                <div class="linha-frete">
+                    <input type="text" id="cep" name="cep" inputmode="numeric" placeholder="Digite seu CEP" maxlength="9">
+                    <button type="submit" class="btn-calcular">Calcular</button>
+                </div>
+
+                <p class="erro" id="erro-cep" role="alert"></p>
+
+                <ul class="resultado-frete" id="resultado-frete" hidden></ul>
+
+            </form>
+
+            <div class="linha-resumo">
+                <span>Frete</span>
+                <span id="valor-frete">A calcular</span>
+            </div>
+
+            <div class="linha-resumo linha-total">
+                <span>Total</span>
+                <span id="valor-total">R$ 0,00</span>
+            </div>
+
+            <a href="../finalizar pagamentos/pagamentos.html" class="btn-finalizar" id="btn-finalizar">
+                Finalizar compra
+            </a>
+
+        </aside>
+
+    </section>
+
+    <!-- PRODUTOS SUGERIDOS -->
+
+    <section class="gostar" id="sugestoes">
+
+        <h2 class="titulo-sugestoes">Produtos que você pode gostar:</h2>
+
+        <div class="catalogo">
+
+            <!-- SMARTWATCH -->
+
+            <div class="card" id="card-smartwatch"
+                 data-id="smartwatch-samsung"
+                 data-nome="SmartWatch Samsung"
+                 data-preco="245.25"
+                 data-imagem="../carrinho/img/relogio.JPG"
+                 data-cores="Preta,Cinza,Laranja">
+
+                <button type="button" class="coracao-card" aria-label="Favoritar SmartWatch Samsung" aria-pressed="false">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+
+                <img src="./img/relogio.JPG" alt="SmartWatch Samsung" class="foto-card">
+
+                <h3 class="nome-card">SmartWatch Samsung</h3>
+
+                <div class="avaliacao" role="group" aria-label="Avaliar SmartWatch Samsung">
+                    <button type="button" class="estrela-btn" aria-label="1 estrela"><i class="fa-solid fa-star estrela"></i></button>
+                    <button type="button" class="estrela-btn" aria-label="2 estrelas"><i class="fa-solid fa-star estrela"></i></button>
+                    <button type="button" class="estrela-btn" aria-label="3 estrelas"><i class="fa-solid fa-star estrela"></i></button>
+                    <button type="button" class="estrela-btn" aria-label="4 estrelas"><i class="fa-solid fa-star estrela"></i></button>
+                    <button type="button" class="estrela-btn" aria-label="5 estrelas"><i class="fa-solid fa-star estrela"></i></button>
+                </div>
+                <p class="avaliacao-texto" aria-live="polite"></p>
+
+                <p class="preco-card">R$245,25</p>
+                <button type="button" class="btn-carrinho">Adicionar ao Carrinho</button>
+
+            </div>
+
+
+            <!-- JAQUETA FILA -->
+
+            <div class="card" id="card-fila"
+                 data-id="jaqueta-fila-masc"
+                 data-nome="Jaqueta Fila Masc."
+                 data-preco="89.90"
+                 data-imagem="../carrinho/img/fila.JPG"
+                 data-cores="Preta,Azul,Cinza"
+                 data-tamanho="M">
+
+                <button type="button" class="coracao-card" aria-label="Favoritar Jaqueta Fila Masc." aria-pressed="false">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+
+                <img src="./img/fila.JPG" alt="Jaqueta Fila" class="foto-card">
+
+                <h3 class="nome-card">Jaqueta Fila Masc.</h3>
+
+                <div class="avaliacao" role="group" aria-label="Avaliar Jaqueta Fila Masc.">
+                    <button type="button" class="estrela-btn" aria-label="1 estrela"><i class="fa-solid fa-star estrela"></i></button>
+                    <button type="button" class="estrela-btn" aria-label="2 estrelas"><i class="fa-solid fa-star estrela"></i></button>
+                    <button type="button" class="estrela-btn" aria-label="3 estrelas"><i class="fa-solid fa-star estrela"></i></button>
+                    <button type="button" class="estrela-btn" aria-label="4 estrelas"><i class="fa-solid fa-star estrela"></i></button>
+                    <button type="button" class="estrela-btn" aria-label="5 estrelas"><i class="fa-solid fa-star estrela"></i></button>
+                </div>
+                <p class="avaliacao-texto" aria-live="polite"></p>
+
+                <p class="preco-card">R$89,90</p>
+
+                <button type="button" class="btn-carrinho">Adicionar ao Carrinho</button>
+
+            </div>
+
+
+            <!-- FONE BLUETOOTH -->
+
+            <div class="card" id="card-fone"
+                 data-id="fone-bluetooth-redmi"
+                 data-nome="Fone Bluetooth Redmi"
+                 data-preco="310.25"
+                 data-imagem="../carrinho/img/fone.JPG"
+                 data-cores="Preta,Branca">
+
+                <button type="button" class="coracao-card" aria-label="Favoritar Fone Bluetooth Redmi" aria-pressed="false">
+                    <i class="fa-regular fa-heart"></i>
+                </button>
+
+                <img src="./img/fone.JPG" alt="Fone Bluetooth Redmi" class="foto-card">
+
+                <h3 class="nome-card">Fone Bluetooth Redmi</h3>
+
+                <div class="avaliacao" role="group" aria-label="Avaliar Fone Bluetooth Redmi">
+                    <button type="button" class="estrela-btn" aria-label="1 estrela"><i class="fa-solid fa-star estrela"></i></button>
+                    <button type="button" class="estrela-btn" aria-label="2 estrelas"><i class="fa-solid fa-star estrela"></i></button>
+                    <button type="button" class="estrela-btn" aria-label="3 estrelas"><i class="fa-solid fa-star estrela"></i></button>
+                    <button type="button" class="estrela-btn" aria-label="4 estrelas"><i class="fa-solid fa-star estrela"></i></button>
+                    <button type="button" class="estrela-btn" aria-label="5 estrelas"><i class="fa-solid fa-star estrela"></i></button>
+                </div>
+                <p class="avaliacao-texto" aria-live="polite"></p>
+
+                <p class="preco-card">R$310,25</p>
+
+                <button type="button" class="btn-carrinho">Adicionar ao Carrinho</button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- AVISO (adicionado, removido, favoritado...) -->
+    <div class="aviso" id="aviso" role="status" aria-live="polite" hidden>
+        <span id="aviso-texto"></span>
+        <button type="button" class="aviso-acao" id="aviso-acao" hidden></button>
+        <button type="button" class="aviso-fechar" id="aviso-fechar" aria-label="Fechar aviso">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+    </div>
+
+    <!-- RODAPÉ -->
+
+    <footer id="rodape-site">
+
+        <div class="rodape">
+
+            <div class="atendimento">
+
+                <h2 class="titulo-atendimento">Central de atendimento:</h2>
+                <a href="../contato/contato.html" class="btn-duvidas">Tire suas dúvidas</a>
+
+                <h2 class="titulo-atendimento">Central de vendas:</h2>
+                <p class="telefone">(11) 3028-5355</p>
+
+            </div>
+
+            <div class="redes-sociais">
+                <i class="fa-brands fa-instagram rede instagram"></i>
+                <i class="fa-brands fa-twitter rede twitter"></i>
+                <i class="fa-brands fa-facebook-f rede facebook"></i>
+                <i class="fa-brands fa-tiktok rede tiktok"></i>
+            </div>
+
+            <div class="aplicativo">
+
+                <i class="fa-solid fa-mobile-screen-button icone-app"></i>
+
+                <div class="texto-app">
+                    <h2>App Force One Sports</h2>
+                    <p>Conheça as vantagens</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="direitos">
+            <p>© Force One Sports 2026</p>
+        </div>
+
+    </footer>
+
+    <script src="./carrinho.js"></script>
+
+</body>
+</html>
