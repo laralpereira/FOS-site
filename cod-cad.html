@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Código de cadastro | Force One Sport</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./cod-cad.css">
+
+</head>
+<body>
+
+  <main class="pagina">
+
+    <a href="../index.html" class="logo-link" aria-label="Force One Sport - página inicial">
+      <!-- Troque o caminho pelo nome real do arquivo exportado do Figma -->
+      <img src="../logo/logo.png" alt="Force One Sport" class="logo">
+    </a>
+
+    <form class="card" id="form-codigo" autocomplete="off" novalidate>
+      <h1 class="card__titulo">Cadastre-se</h1>
+
+      <label for="codigo" class="card__texto">Enviamos um código para o seu e-mail!</label>
+
+      <div class="campo" id="campo-codigo">
+        <input type="text" id="codigo" name="codigo" class="campo__input" placeholder="Digite o código" autocomplete="off" aria-describedby="erro-codigo">
+      </div>
+      <p class="erro" id="erro-codigo" role="alert"></p>
+
+      <!-- Âncora: ajuste o href quando ligar as páginas -->
+      <a href="../cadastro/cadastro.html" class="btn" id="btn-cadastro">Página de Cadastro</a>
+
+      <p class="card__login">
+        Já possui login?
+        <a href="../index.html" class="link-entrar" id="link-entrar">Entrar!</a>
+      </p>
+
+    </form>
+
+  </main>
+
+  <script src="./cod-cad.js"></script>
+
+</body>
+</html>
