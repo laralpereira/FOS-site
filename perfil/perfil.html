@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Meu Perfil | Force One Sports</title>
+
+    <link rel="stylesheet" href="./perfil.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+</head>
+
+<body>
+
+    <div class="faixa-promocao">
+        <p>Até 70% OFF na primeira compra!</p>
+    </div>
+
+    <header id="topo">
+
+        <nav class="navegacao">
+
+            <a href="../home/home.html" class="logo-link" aria-label="Ir para a página inicial">
+            <img src="./imagens/logo.png" alt="logo">
+            </a>
+
+            <form class="pesquisa" id="form-pesquisa" role="search" autocomplete="off">
+                <button type="submit" class="btn-pesquisa" aria-label="Pesquisar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <input type="search" id="campo-pesquisa" placeholder="Buscar..." aria-label="Buscar produtos">
+            </form>
+
+            <div class="icones">
+                <a href="../favoritos/favoritos.html" aria-label="Favoritos">
+                    <i class="fa-solid fa-heart coracao"></i>
+                </a>
+                <a href="../carrinho/carrinho.html" aria-label="Carrinho">
+                    <i class="fa-solid fa-cart-shopping carrinho"></i>
+                </a>
+                <a href="../perfil/perfil.html" aria-label="Meu perfil">
+                    <i class="fa-solid fa-user usuario"></i>
+                </a>
+            </div>
+
+            <div class="categorias">
+
+                <div class="categoria" id="cat-roupas" tabindex="0">
+                    <h3>Roupas</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+
+                    <ul class="submenu">
+                        <li><a href="#">Camisetas</a></li>
+                        <li><a href="#">Blusas</a></li>
+                        <li><a href="#">Calças</a></li>
+                        <li><a href="#">Shorts</a></li>
+                        <li><a href="#">Jaquetas</a></li>
+                    </ul>
+                </div>
+
+                <div class="categoria" id="cat-sapatos" tabindex="0">
+                    <h3>Sapatos</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+
+                    <ul class="submenu">
+                        <li><a href="#">Tênis</a></li>
+                        <li><a href="#">Chuteiras</a></li>
+                        <li><a href="#">Sandálias</a></li>
+                        <li><a href="#">Botas</a></li>
+                    </ul>
+                </div>
+
+                <div class="categoria" id="cat-acessorios" tabindex="0">
+                    <h3>Acessórios</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+
+                    <ul class="submenu">
+                        <li><a href="#">Bonés</a></li>
+                        <li><a href="#">Mochilas</a></li>
+                        <li><a href="#">Meias</a></li>
+                        <li><a href="#">Luvas</a></li>
+                    </ul>
+                </div>
+
+                <div class="categoria" id="cat-equipamentos" tabindex="0">
+                    <h3>Equipamentos</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+
+                    <ul class="submenu">
+                        <li><a href="#">Bolas</a></li>
+                        <li><a href="#">Garrafas</a></li>
+                        <li><a href="#">Caneleiras</a></li>
+                        <li><a href="#">Halteres</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <i class="fa-solid fa-bars menu"></i>
+
+        </nav>
+
+    </header>
+
+    <aside class="menu-lateral" id="menu-lateral">
+
+        <button class="fechar-menu" id="fechar-menu">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="usuario-menu">
+            <i class="fa-solid fa-user"></i>
+            <span>Olá, faça seu login!</span>
+        </div>
+
+        <nav class="opcoes-menu">
+
+            <a href="../perfil/perfil.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Meu perfil
+            </a>
+
+            <a href="../meus pedidos/pedidos.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Meus pedidos
+            </a>
+
+            <a href="../endereços/enderecos.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Meus endereços
+            </a>
+
+            <a href="../favoritos/favoritos.html">
+               <i class="fa-solid fa-chevron-down"></i>
+               Favoritos
+            </a>
+
+            <a href="../carrinho/carrinho.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Carrinho
+            </a>
+
+            <a href="../contato/contato.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Contato
+            </a>
+
+        </nav>
+
+
+        <div class="ajuda-menu">
+
+            <a href="../contato/contato.html">
+                <i class="fa-solid fa-circle-question"></i>
+                Ajuda
+            </a>
+
+            <a href="../index.html" id="sair-menu">
+               <i class="fa-solid fa-circle-arrow-right"></i>
+               Sair
+            </a>
+
+        </div>
+
+    </aside>
+
+    <section class="titulo-perfil">
+
+        <i class="fa-solid fa-user usuario"></i>
+        <h1 class="titulo-pagina">Meu Perfil</h1>
+
+    </section>
+
+    <main class="conteudo-perfil">
+
+        <form id="form-perfil" autocomplete="off" novalidate>
+
+            <div class="colunas">
+
+                <!-- DADOS PESSOAIS -->
+
+                <section class="dados">
+
+                    <h3>Dados pessoais</h3>
+
+                    <input type="text" id="nome" name="nome" placeholder="Nome completo" aria-label="Nome completo">
+                    <p class="erro" id="erro-nome" role="alert"></p>
+
+                    <input type="date" id="nascimento" name="nascimento" aria-label="Data de nascimento">
+                    <p class="erro" id="erro-nascimento" role="alert"></p>
+
+                    <input type="text" id="cpf" name="cpf" placeholder="CPF (opcional)" inputmode="numeric" aria-label="CPF">
+                    <p class="erro" id="erro-cpf" role="alert"></p>
+
+                    <div class="sexo">
+
+                        <strong>Sexo</strong>
+
+                        <div class="opcoes">
+
+                            <label>
+                                <input type="radio" name="sexo" value="masculino">
+                                Masculino
+                            </label>
+
+                            <label>
+                                <input type="radio" name="sexo" value="feminino">
+                                Feminino
+                            </label>
+
+                        </div>
+
+                    </div>
+
+                    <input type="tel" id="telefone" name="telefone" placeholder="Telefone (opcional)" inputmode="numeric" aria-label="Telefone">
+                    <p class="erro" id="erro-telefone" role="alert"></p>
+
+                </section>
+
+
+                <!-- DADOS DE ACESSO -->
+
+                <section class="acesso">
+
+                    <h3>Dados de acesso</h3>
+
+                    <input type="email" id="email" name="email" placeholder="E-mail atual" aria-label="E-mail atual">
+                    <p class="erro" id="erro-email" role="alert"></p>
+
+                    <div class="botoes-alteracao">
+
+                        <button type="button" id="btn-alterar-email">Alterar E-mail</button>
+                        <button type="button" id="btn-alterar-senha">Alterar senha</button>
+
+                    </div>
+
+                    <h3>Central de preferências</h3>
+
+                    <div class="preferencias">
+
+                        <label>
+                            <input type="checkbox" id="pref-whatsapp">
+                            Quero receber ofertas por WhatsApp
+                        </label>
+
+                        <label>
+                            <input type="checkbox" id="pref-email">
+                            Quero receber ofertas por e-mail
+                        </label>
+
+                        <label>
+                            <input type="checkbox" id="pref-pedidos">
+                            Quero receber notificações dos meus pedidos
+                        </label>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+
+            <!-- CONTAS VINCULADAS -->
+
+            <div class="contas">
+
+                <button type="button" class="google">
+                    Desvincule sua conta<br>Google
+                    <i class="fa-brands fa-google"></i>
+                </button>
+
+                <button type="button" class="facebook">
+                    Vincule sua conta<br>Facebook
+                    <i class="fa-brands fa-facebook"></i>
+                </button>
+
+            </div>
+
+
+            <!-- SALVAR INFORMAÇÕES -->
+
+            <div class="salvar">
+
+                <button type="submit">Salvar informações</button>
+
+            </div>
+
+        </form>
+
+    </main>
+
+    <!-- aviso curto (ex.: "Informações salvas!") -->
+    <div class="aviso" id="aviso" role="status" aria-live="polite"></div>
+
+    <footer id="rodape-site">
+
+        <div class="rodape">
+
+            <div class="atendimento">
+
+                <h2 class="titulo-atendimento">Central de atendimento:</h2>
+                <a href="../contato/contato.html" class="btn-duvidas">Tire suas dúvidas</a>
+
+                <h2 class="titulo-atendimento">Central de vendas:</h2>
+                <p class="telefone">(11) 3028-5355</p>
+
+            </div>
+
+            <div class="redes-sociais">
+                <i class="fa-brands fa-instagram rede instagram"></i>
+                <i class="fa-brands fa-twitter rede twitter"></i>
+                <i class="fa-brands fa-facebook-f rede facebook"></i>
+                <i class="fa-brands fa-tiktok rede tiktok"></i>
+            </div>
+
+            <div class="aplicativo">
+
+                <i class="fa-solid fa-mobile-screen-button icone-app"></i>
+
+                <div class="texto-app">
+                    <h2>App Force One Sports</h2>
+                    <p>Conheça as vantagens</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="direitos">
+            <p>© Force One Sports 2026</p>
+        </div>
+
+    </footer>
+
+    <script src="./perfil.js"></script>
+
+</body>
+
+</html>
