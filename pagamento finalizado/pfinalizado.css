@@ -1,0 +1,401 @@
+/* CONFIGURAÇÕES GERAIS */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    width: 100%;
+    background-color: white;
+    color: #1e1e1e;
+}
+
+
+/* CABEÇALHO */
+
+#topo {
+    background-color: #1e1e1e;
+    color: white;
+    padding: 10px 25px;
+}
+
+.navegacao {
+    display: grid;
+    grid-template-columns: 150px 1fr 180px;
+    grid-template-rows: 45px 35px;
+    align-items: center;
+}
+
+/* a logo é um link para a home */
+.navegacao > .logo-link {
+    grid-column: 1;
+    grid-row: 1 / 3;
+    display: block;
+}
+
+.logo-link img {
+    display: block;
+    width: 140px;
+}
+
+.pesquisa {
+    grid-column: 2;
+    grid-row: 1;
+    background-color: #ddd;
+    color: black;
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 15px;
+    height: 35px;
+    font-size: 15px;
+}
+
+.pesquisa i {
+    font-size: 16px;
+}
+
+.icones {
+    grid-column: 3;
+    grid-row: 1;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.icones i {
+    color: #ff9000;
+    font-size: 25px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.categorias {
+    grid-column: 2;
+    grid-row: 2;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.categoria {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.categoria h3 {
+    font-size: 15px;
+    font-weight: normal;
+}
+
+.seta {
+    font-size: 12px;
+    transition: 0.3s;
+}
+
+.menu {
+    grid-column: 3;
+    grid-row: 2;
+    justify-self: end;
+    font-size: 23px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.icones i:hover,
+.menu:hover {
+    color: white;
+    transform: scale(1.2);
+}
+
+.categoria:hover {
+    color: #ff9000;
+    transform: translateY(-3px);
+}
+
+.categoria:hover .seta {
+    transform: rotate(180deg);
+}
+
+
+/* MENU LATERAL */
+
+.menu-lateral {
+    position: fixed;
+    top: 0;
+    right: -290px;
+    width: 290px;
+    height: 100%;
+    background-color: #ff9000;
+    z-index: 1000;
+    padding: 25px;
+    transition: 0.3s;
+    display: flex;
+    flex-direction: column;
+}
+
+.menu-lateral.aberto {
+    right: 0;
+}
+
+.fechar-menu {
+    align-self: flex-end;
+    background: none;
+    border: none;
+    font-size: 25px;
+    cursor: pointer;
+}
+
+.usuario-menu {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 17px;
+    font-weight: bold;
+    padding: 25px 0;
+    border-bottom: 1px solid #1e1e1e;
+}
+
+.usuario-menu i {
+    font-size: 25px;
+}
+
+.opcoes-menu {
+    display: flex;
+    flex-direction: column;
+    margin-top: 20px;
+    gap: 22px;
+}
+
+.opcoes-menu a,
+.ajuda-menu a {
+    color: #1e1e1e;
+    text-decoration: none;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.opcoes-menu a:hover,
+.ajuda-menu a:hover {
+    transform: translateX(5px);
+    font-weight: bold;
+}
+
+.ajuda-menu {
+    margin-top: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+
+/* TÍTULO DA PÁGINA */
+
+#pagamento {
+    background-color: #ff9000;
+    height: 90px;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 50px;
+    gap: 15px;
+}
+
+.cartao {
+    font-size: 28px;
+    color: #1e1e1e;
+}
+
+.titulo-pagina {
+    font-size: 28px;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin: 0;
+}
+
+
+/* CONTEÚDO PRINCIPAL */
+
+.conteudo-pagamento {
+    min-height: 350px;
+    padding: 60px 5%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/* MENSAGEM DE SUCESSO */
+
+.mensagem-sucesso {
+    width: 90%;
+    max-width: 1100px;
+    min-height: 250px;
+    background-color: #ff9000;
+    border-radius: 12px;
+    padding: 35px 60px;
+    text-align: center;
+}
+
+.mensagem-sucesso h2 {
+    font-size: 26px;
+    margin-bottom: 20px;
+}
+
+.mensagem-sucesso p {
+    font-size: 18px;
+    line-height: 1.6;
+    text-align: left;
+    margin: 0 auto 20px;
+    max-width: 800px;
+}
+
+.btn-principal {
+    display: block;
+    width: 180px;
+    margin: 0 auto;
+    padding: 12px;
+    background-color: black;
+    color: #ff9000;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 15px;
+    font-weight: bold;
+    transition: 0.3s ease;
+}
+
+.btn-principal:hover {
+    background-color: white;
+    color: black;
+    transform: translateY(-2px);
+}
+
+
+/* RODAPÉ */
+
+#rodape-site {
+    background-color: #ff9000;
+    color: black;
+}
+
+.rodape {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: 75px 100px;
+    grid-template-areas:
+        "atendimento redes"
+        "atendimento aplicativo";
+    align-items: center;
+    padding: 25px 3%;
+}
+
+.atendimento {
+    grid-area: atendimento;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.titulo-atendimento {
+    font-size: 20px;
+}
+
+.btn-duvidas {
+    width: 70%;
+    padding: 9px 20px;
+    background-color: black;
+    color: white;
+    border: none;
+    border-radius: 20px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.btn-duvidas:hover {
+    background-color: white;
+    color: black;
+    transform: scale(1.02);
+}
+
+.atendimento .telefone {
+    font-size: 17px;
+}
+
+.redes-sociais {
+    grid-area: redes;
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+
+.rede {
+    font-size: 25px;
+    color: white;
+    padding: 10px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.rede:hover {
+    transform: translateY(-5px) scale(1.1);
+}
+
+.instagram {
+    background: linear-gradient(45deg, #ff9900, #e130a0, #833ab4);
+}
+
+.twitter {
+    background-color: #1da1f2;
+}
+
+.facebook {
+    background-color: #4267a9;
+    padding: 10px 15px;
+}
+
+.tiktok {
+    background-color: black;
+    color: #00f2ea;
+}
+
+.aplicativo {
+    grid-area: aplicativo;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.icone-app {
+    font-size: 75px;
+}
+
+.texto-app h2 {
+    font-size: 20px;
+    margin-bottom: 5px;
+}
+
+.texto-app p {
+    font-size: 14px;
+}
+
+.direitos {
+    background-color: black;
+    color: #ff9000;
+    text-align: center;
+    padding: 15px;
+    font-size: 15px;
+}
