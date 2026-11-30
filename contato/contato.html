@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contato | Force One Sport</title>
+
+    <link rel="stylesheet" href="./contato.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <header id="topo">
+
+    <nav class="navegacao">
+
+          <a href="../home/home.html" class="logo-link" aria-label="Ir para a página inicial">
+          <img src="./img/logo.png" alt="logo">
+          </a>
+
+     <form class="pesquisa" id="form-pesquisa" role="search" autocomplete="off">
+        <button type="submit" class="btn-pesquisa" aria-label="Pesquisar">
+         <i class="fa-solid fa-magnifying-glass"></i>
+        </button>
+
+        <input type="search" id="campo-pesquisa" placeholder="Buscar..." aria-label="Buscar produtos">
+     </form>
+
+     <div class="icones">
+
+                <a href="../favoritos/favoritos.html" aria-label="Favoritos">
+                    <i class="fa-solid fa-heart coracao"></i>
+                </a>
+                <a href="../carrinho/carrinho.html" aria-label="Carrinho">
+                    <i class="fa-solid fa-cart-shopping carrinho"></i>
+                </a>
+                <a href="../perfil/perfil.html" aria-label="Meu perfil">
+                    <i class="fa-solid fa-user usuario"></i>
+                </a>
+
+    </div>
+
+            <div class="categorias">
+
+                <div class="categoria" id="cat-roupas" tabindex="0">
+                    <h3>Roupas</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+
+                    <ul class="submenu">
+                        <li><a href="#">Camisetas</a></li>
+                        <li><a href="#">Blusas</a></li>
+                        <li><a href="#">Calças</a></li>
+                        <li><a href="#">Shorts</a></li>
+                        <li><a href="#">Jaquetas</a></li>
+                    </ul>
+                </div>
+
+                <div class="categoria" id="cat-sapatos" tabindex="0">
+                    <h3>Sapatos</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+
+                    <ul class="submenu">
+                        <li><a href="#">Tênis</a></li>
+                        <li><a href="#">Chuteiras</a></li>
+                        <li><a href="#">Sandálias</a></li>
+                        <li><a href="#">Botas</a></li>
+                    </ul>
+                </div>
+
+                <div class="categoria" id="cat-acessorios" tabindex="0">
+                    <h3>Acessórios</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+
+                    <ul class="submenu">
+                        <li><a href="#">Bonés</a></li>
+                        <li><a href="#">Mochilas</a></li>
+                        <li><a href="#">Meias</a></li>
+                        <li><a href="#">Luvas</a></li>
+                    </ul>
+                </div>
+
+                <div class="categoria" id="cat-equipamentos" tabindex="0">
+                    <h3>Equipamentos</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+
+                    <ul class="submenu">
+                        <li><a href="#">Bolas</a></li>
+                        <li><a href="#">Garrafas</a></li>
+                        <li><a href="#">Caneleiras</a></li>
+                        <li><a href="#">Halteres</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <i class="fa-solid fa-bars menu"></i>
+
+        </nav>
+
+    </header>
+
+    <aside class="menu-lateral" id="menu-lateral">
+
+        <button class="fechar-menu" id="fechar-menu">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="usuario-menu">
+            <i class="fa-solid fa-user"></i>
+            <span>Olá, faça seu login!</span>
+        </div>
+
+        <nav class="opcoes-menu">
+
+            <a href="../perfil/perfil.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Meu perfil
+            </a>
+
+            <a href="../meus pedidos/pedidos.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Meus pedidos
+            </a>
+
+            <a href="../endereços/enderecos.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Meus endereços
+            </a>
+
+            <a href="../favoritos/favoritos.html">
+               <i class="fa-solid fa-chevron-down"></i>
+               Favoritos
+            </a>
+
+            <a href="../carrinho/carrinho.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Carrinho
+            </a>
+
+            <a href="../contato/contato.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Contato
+            </a>
+
+        </nav>
+
+
+        <div class="ajuda-menu">
+
+            <a href="../contato/contato.html">
+                <i class="fa-solid fa-circle-question"></i>
+                Ajuda
+            </a>
+
+            <a href="../index.html" id="sair-menu">
+               <i class="fa-solid fa-circle-arrow-right"></i>
+               Sair
+            </a>
+
+        </div>
+
+    </aside>
+
+    <section id="contato">
+
+        <i class="fa-solid fa-phone telefone"></i>
+        <h1 class="titulo-pagina">Contato</h1>
+
+    </section>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <main class="conteudo-ajuda">
+
+        <!-- ATALHOS (abrem a pergunta correspondente) -->
+        <section class="atalhos-ajuda">
+
+            <a href="#trocas" class="card-atalho">
+                <h3>Trocas e<br>devoluções</h3>
+                <div class="icone-atalho">
+                    <i class="fa-solid fa-arrows-rotate"></i>
+                </div>
+            </a>
+
+            <a href="#pedidos" class="card-atalho">
+                <h3>Meus<br>pedidos</h3>
+                <div class="icone-atalho">
+                    <i class="fa-solid fa-box-open"></i>
+                </div>
+            </a>
+
+            <a href="#reembolso" class="card-atalho">
+                <h3>Vales e<br>reembolso</h3>
+                <div class="icone-atalho">
+                    <i class="fa-solid fa-money-bill-transfer"></i>
+                </div>
+            </a>
+
+            <a href="../perfil/perfil.html" class="card-atalho">
+                <h3>Meus dados</h3>
+                <div class="icone-atalho">
+                    <i class="fa-solid fa-user"></i>
+                </div>
+            </a>
+
+        </section>
+
+        <!-- BUSCA DE PERGUNTAS -->
+        <section class="busca-ajuda">
+
+            <h3>Ou digite sua pergunta no campo abaixo:</h3>
+
+            <div class="campo-busca">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <input type="search" id="buscar-pergunta" autocomplete="off" aria-label="Digite sua pergunta">
+            </div>
+
+        </section>
+
+        <!-- PERGUNTAS FREQUENTES (clique para abrir a resposta) -->
+        <section class="perguntas-frequentes">
+
+            <h3 id="titulo-perguntas">Perguntas Frequentes:</h3>
+
+            <!-- CANCELAMENTO -->
+            <div class="pergunta" id="cancelamento">
+
+                <button type="button" class="pergunta-botao" aria-expanded="false" aria-controls="resposta-cancelamento">
+                    <span>Como faço para cancelar a minha compra?</span>
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+            <div class="resposta" id="resposta-cancelamento" role="region">
+                 <div class="resposta-conteudo">
+                    <div class="resposta-texto">
+                         <p>Você pode cancelar o pedido enquanto ele ainda não foi enviado.</p>
+
+                        <ol class="passos">
+                            <li>Acesse <a href="../meus pedidos/pedidos.html">Meus pedidos</a>.</li>
+                            <li>Escolha o pedido que deseja cancelar.</li>
+                            <li>Clique em cancelar e confirme.</li>
+                        </ol>
+
+                        <p class="dica">
+                            <i class="fa-solid fa-circle-info"></i>
+                            <span>Seu pedido já foi enviado? Recuse a entrega ou peça a devolução em até 7 dias corridos após o recebimento.</span>
+                        </p>
+
+                    </div>
+                 </div>
+              </div>
+            </div>
+
+            <!-- NOTA FISCAL -->
+            <div class="pergunta" id="nota-fiscal">
+
+                <button type="button" class="pergunta-botao" aria-expanded="false" aria-controls="resposta-nota-fiscal">
+                    <span>Como consulto a nota fiscal?</span>
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+                <div class="resposta" id="resposta-nota-fiscal" role="region">
+
+                    <div class="resposta-conteudo">
+
+                        <div class="resposta-texto">
+                            
+                        <p>A nota fiscal é emitida depois que o pagamento é aprovado.</p>
+
+                        <ol class="passos">
+                            <li>Ela é enviada para o e-mail cadastrado na compra.</li>
+                            <li>Também fica disponível em <a href="../meus pedidos/pedidos.html">Meus pedidos</a>, nos detalhes do pedido.</li>
+                            <li>Com a chave de acesso (44 números) você também consegue consultar a nota no portal nacional da NF-e.</li>
+                        </ol>
+
+                        <p class="dica">
+                            <i class="fa-solid fa-circle-info"></i>
+                            <span>Não encontrou? Olhe a caixa de spam ou fale com a gente informando o número do pedido.</span>
+                        </p>
+                        
+                       </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- PEDIDO NÃO RECEBIDO -->
+            <div class="pergunta" id="pedido">
+
+                <button type="button" class="pergunta-botao" aria-expanded="false" aria-controls="resposta-pedido">
+                    <span>Ainda não recebi o meu pedido, o que fazer?</span>
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+                <div class="resposta" id="resposta-pedido" role="region">
+                    
+                    <div class="resposta-conteudo">
+                        <div class="resposta-texto">
+                            <p>Primeiro, confira se o prazo informado no cálculo de frete (pelo CEP) já terminou.</p>
+
+                            <ol class="passos">
+                                <li>Acompanhe o status em <a href="../meus-pedidos/pedidos.html">Meus pedidos</a> e use o código de rastreio.</li>
+                                <li>Confirme se o endereço de entrega está correto.</li>
+                                <li>Se o prazo acabou e o pedido não chegou, fale com a gente pelo chat ou por e-mail com o número do pedido.</li>
+                            </ol>
+
+                            <p class="dica">
+                                <i class="fa-solid fa-circle-info"></i>
+                                <span>Se tentaram entregar e não havia ninguém, a transportadora costuma deixar um aviso com os próximos passos.</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- TROCAS E DEVOLUÇÕES -->
+            <div class="pergunta" id="trocas">
+                <button type="button" class="pergunta-botao" aria-expanded="false" aria-controls="resposta-trocas">
+                    <span>Como faço uma troca ou devolução?</span>
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+                <div class="resposta" id="resposta-trocas" role="region">
+                    <div class="resposta-conteudo">
+                        <div class="resposta-texto">
+                            <p>Você tem duas opções:</p>
+
+                            <ul class="lista">
+                                <li><strong>Arrependimento:</strong> até 7 dias corridos após receber o produto, direito garantido pelo Código de Defesa do Consumidor.</li>
+                                <li><strong>Troca</strong> (tamanho, cor ou defeito): até 30 dias após receber o produto.</li>
+                            </ul>
+
+                            <ol class="passos">
+                                <li>Entre em <a href="../meus-pedidos/pedidos.html">Meus pedidos</a> e escolha o pedido.</li>
+                                <li>Informe o motivo da troca ou devolução.</li>
+                                <li>Envie o produto na embalagem original, com as etiquetas.</li>
+                            </ol>
+
+                            <p class="dica">
+                                <i class="fa-solid fa-circle-info"></i>
+                                <span>O produto precisa estar sem sinais de uso.</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- MEUS PEDIDOS -->
+            <div class="pergunta" id="pedidos">
+                <button type="button" class="pergunta-botao" aria-expanded="false" aria-controls="resposta-pedidos">
+                    <span>Como acompanho os meus pedidos?</span>
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+                <div class="resposta" id="resposta-pedidos" role="region">
+                    <div class="resposta-conteudo">
+                        <div class="resposta-texto">
+                            <p>Cada pedido passa por estas etapas:</p>
+
+                            <ol class="passos">
+                                <li><strong>Pedido recebido:</strong> recebemos a sua compra.</li>
+                                <li><strong>Pagamento aprovado:</strong> o pagamento foi confirmado.</li>
+                                <li><strong>Em separação:</strong> estamos preparando o seu pedido.</li>
+                                <li><strong>Enviado:</strong> saiu para entrega, com código de rastreio.</li>
+                                <li><strong>Entregue:</strong> o pedido chegou ao endereço.</li>
+                            </ol>
+
+                            <p class="dica">
+                                <i class="fa-solid fa-circle-info"></i>
+                                <span>Veja o status de cada compra em <a href="../meus-pedidos/pedidos.html">Meus pedidos</a>.</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- VALES E REEMBOLSO -->
+            <div class="pergunta" id="reembolso">
+                <button type="button" class="pergunta-botao" aria-expanded="false" aria-controls="resposta-reembolso">
+                    <span>Como funcionam os vales e o reembolso?</span>
+                    <i class="fa-solid fa-chevron-right"></i>
+                </button>
+
+                <div class="resposta" id="resposta-reembolso" role="region">
+                    <div class="resposta-conteudo">
+                        <div class="resposta-texto">
+                            <p>Quando um pedido é cancelado ou devolvido, o valor volta de acordo com a forma de pagamento:</p>
+
+                            <ul class="lista">
+                                <li><strong>Pix:</strong> devolvido na conta de origem em poucos dias úteis.</li>
+                                <li><strong>Cartão de crédito:</strong> estorno em até 2 faturas, conforme a operadora.</li>
+                                <li><strong>Vale:</strong> vira crédito na sua conta para usar em uma nova compra.</li>
+                            </ul>
+
+                            <p class="dica">
+                                <i class="fa-solid fa-circle-info"></i>
+                                <span>Os prazos podem variar de acordo com o banco ou a operadora do cartão.</span>
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <p class="sem-resultado" id="sem-resultado" hidden>
+                Não encontramos essa pergunta. Fale com a gente pelo
+                <button type="button" class="link-botao" data-abrir="chat">chat</button>
+                ou por
+                <button type="button" class="link-botao" data-abrir="email">e-mail</button>.
+            </p>
+
+        </section>
+
+        <!-- OUTRAS FORMAS DE CONTATO -->
+        <section class="outros-contatos">
+
+            <h2>Não encontrou o que estava procurando?</h2>
+
+            <div class="botoes-contato">
+                <a href="#chat" class="btn-contato" id="btn-chat" data-abrir="chat">Acesse o chat</a>
+                <a href="mailto:atendimento@forceonesports.com" class="btn-contato" id="btn-email" data-abrir="email">Envie um e-mail</a>
+            </div>
+
+            <h2 class="titulo-telefone">Ou se preferir ligue para</h2>
+
+            <div class="telefones">
+
+                <a href="tel:+551130285355" class="card-telefone" aria-label="Ligar para o atendimento: (11) 3028-5355">
+                    <h3>Atendimento</h3>
+                    <i class="fa-solid fa-phone"></i>
+                    <p>(11) 3028-5355</p>
+                </a>
+
+                <a href="tel:+551130285355" class="card-telefone" aria-label="Ligar para a central de vendas: (11) 3028-5355">
+                    <h3>Central de<br>vendas</h3>
+                    <i class="fa-solid fa-phone"></i>
+                    <p>(11) 3028-5355</p>
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- CHAT -->
+    <section class="chat" id="chat" aria-label="Chat de atendimento" hidden>
+
+        <div class="chat-topo">
+
+            <div class="chat-topo-info">
+                <i class="fa-solid fa-headset"></i>
+                <div>
+                    <strong>Force One Sports</strong>
+                    <small>Assistente virtual</small>
+                </div>
+            </div>
+            
+
+            <button type="button" class="chat-fechar" id="chat-fechar" aria-label="Fechar chat">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+        </div>
+
+        <div class="chat-mensagens" id="chat-mensagens" role="log" aria-live="polite"></div>
+
+        <div class="chat-sugestoes" id="chat-sugestoes"></div>
+
+        <form class="chat-form" id="chat-form" autocomplete="off">
+            <input type="text" id="chat-campo" placeholder="Digite sua mensagem..." aria-label="Digite sua mensagem">
+            <button type="submit" aria-label="Enviar mensagem">
+                <i class="fa-solid fa-paper-plane"></i>
+            </button>
+        </form>
+
+    </section>
+
+    <!-- JANELA DE E-MAIL -->
+    <div class="modal" id="modal-email" role="dialog" aria-modal="true" aria-labelledby="modal-email-titulo" hidden>
+
+        <div class="modal-caixa">
+
+            <button type="button" class="modal-fechar" id="modal-fechar" aria-label="Fechar">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+
+            <form id="form-email" novalidate>
+
+                <h2 id="modal-email-titulo">Envie um e-mail</h2>
+                <p class="modal-sub">Escreva sua mensagem para <strong>atendimento@forceonesports.com</strong></p>
+
+                <div class="campo">
+                    <label for="email-nome">Seu nome</label>
+                    <input type="text" id="email-nome" autocomplete="name">
+                    <p class="erro" role="alert"></p>
+                </div>
+
+                <div class="campo">
+                    <label for="email-endereco">Seu e-mail</label>
+                    <input type="email" id="email-endereco" autocomplete="email">
+                    <p class="erro" role="alert"></p>
+                </div>
+
+                <div class="campo">
+                    <label for="email-assunto">Assunto</label>
+                    <select id="email-assunto">
+                        <option value="">Selecione...</option>
+                        <option>Trocas e devoluções</option>
+                        <option>Meus pedidos</option>
+                        <option>Vales e reembolso</option>
+                        <option>Nota fiscal</option>
+                        <option>Sugestão ou elogio</option>
+                        <option>Outro assunto</option>
+                    </select>
+                    <p class="erro" role="alert"></p>
+                </div>
+
+                <div class="campo">
+                    <label for="email-mensagem">Mensagem</label>
+                    <textarea id="email-mensagem" rows="5"></textarea>
+                    <p class="erro" role="alert"></p>
+                </div>
+
+                <button type="submit" class="btn-contato btn-enviar">Enviar mensagem</button>
+
+            </form>
+
+            <div class="email-sucesso" id="email-sucesso" hidden>
+
+                <i class="fa-solid fa-circle-check"></i>
+                <h2 id="email-sucesso-titulo" tabindex="-1">Mensagem pronta!</h2>
+                <p>Abrimos o seu aplicativo de e-mail com tudo preenchido. É só apertar em enviar.</p>
+                <p class="modal-sub">Se nada abriu, copie o endereço e escreva pelo seu e-mail.</p>
+
+                <div class="botoes-contato">
+                    <button type="button" class="btn-contato" id="btn-copiar-email">Copiar endereço</button>
+                    <button type="button" class="btn-contato" id="btn-fechar-sucesso">Fechar</button>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <footer id="rodape-site">
+
+        <div class="rodape">
+
+            <div class="atendimento">
+
+                <h2 class="titulo-atendimento">Central de atendimento:</h2>
+                <a href="#buscar-pergunta" class="btn-duvidas" id="btn-duvidas">Tire suas dúvidas</a>
+
+                <h2 class="titulo-atendimento">Central de vendas:</h2>
+                <p class="telefone">(11) 3028-5355</p>
+
+            </div>
+
+            <div class="redes-sociais">
+                <i class="fa-brands fa-instagram rede instagram"></i>
+                <i class="fa-brands fa-twitter rede twitter"></i>
+                <i class="fa-brands fa-facebook-f rede facebook"></i>
+                <i class="fa-brands fa-tiktok rede tiktok"></i>
+            </div>
+
+            <div class="aplicativo">
+
+                <i class="fa-solid fa-mobile-screen-button icone-app"></i>
+
+                <div class="texto-app">
+                    <h2>App Force One Sports</h2>
+                    <p>Conheça as vantagens</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="direitos">
+            <p>© Force One Sports 2026</p>
+        </div>
+
+    </footer>
+
+    <script src="./contato.js"></script>
+
+</body>
+</html>
