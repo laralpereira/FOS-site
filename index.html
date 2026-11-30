@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Force One Sport</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./login/login.css">
+</head>
+
+<body>
+
+  <main class="pagina">
+
+    <a href="../index.html" class="logo-link" aria-label="Force One Sport - página inicial">
+      <!-- Troque o caminho pelo nome real do arquivo exportado do Figma -->
+      <img src="./logo/logo.png" alt="Force One Sport" class="logo">
+    </a>
+
+    <form class="card" id="form-login" autocomplete="off" novalidate>
+      <h1 class="card__titulo">Faça o login ou cadastre-se já!</h1>
+
+      <div class="campo" id="campo-email">
+
+        <svg class="campo__icone" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M2 5h20v14H2z M2 6l10 7 10-7" fill="currentColor"/>
+          <path d="M2.5 6.2 12 13l9.5-6.8" fill="none" stroke="#FF8C00" stroke-width="1.6"/>
+        </svg>
+        <label for="email" class="campo__label">E-mail:</label>
+        <input type="email" id="email" name="email" class="campo__input" autocomplete="off" aria-describedby="erro-email">
+
+      </div>
+
+      <p class="erro" id="erro-email" role="alert"></p>
+
+      <div class="campo" id="campo-senha">
+
+        <svg class="campo__icone" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M6 10V7a6 6 0 0 1 12 0v3h1.5a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1h-15a1 1 0 0 1-1-1V11a1 1 0 0 1 1-1H6zm2.5 0h7V7a3.5 3.5 0 0 0-7 0v3z" fill="currentColor"/>
+        </svg>
+        <label for="senha" class="campo__label">Senha:</label>
+        <input type="password" id="senha" name="senha" class="campo__input" autocomplete="new-password" aria-describedby="erro-senha">
+
+      </div>
+
+      <p class="erro" id="erro-senha" role="alert"></p>
+
+      <!-- Âncoras: ajuste os href quando ligar as páginas -->
+      <a href="./home/home.html" class="btn btn--entrar" id="btn-entrar">Entrar</a>
+
+      <a href="./redefinir senha-email/redsenha-mail.html" class="btn btn--esqueceu" id="btn-esqueceu">Esqueceu sua senha?</a>
+
+      <p class="card__cadastro">
+        Não possui login?
+        <a href="./email-cadastro/email-cad.html" class="link-cadastro" id="link-cadastro">Cadastre-se!</a>
+      </p>
+
+    </form>
+
+  </main>
+
+  <script src="./login/login.js"></script>
+  
+</body>
+</html>
