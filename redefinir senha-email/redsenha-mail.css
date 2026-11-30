@@ -1,0 +1,194 @@
+/* ====== Variáveis ====== */
+:root {
+  --laranja: #FF8C00;
+  --preto: #000000;
+  --cinza-fundo: #D9D9D9;
+  --cinza-botao: #E6E6E6;
+  --azul-link: #2D5B7F;
+  --erro: #7A0000;
+  --fonte: 'Poppins', Arial, sans-serif;
+}
+
+/* Escala da página (mesma do login): para aumentar ou diminuir TUDO, mude só este valor */
+html {
+  font-size: 16px;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--fonte);
+  background: var(--cinza-fundo);
+  color: var(--preto);
+  min-height: 100vh;
+}
+
+/* ====== Página ====== */
+.pagina {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4rem 1.6rem;
+}
+
+.logo-link {
+  display: block;
+  margin-bottom: 3rem;
+}
+
+.logo {
+  display: block;
+  width: 17.5rem;
+  height: auto;
+}
+
+/* ====== Card laranja ====== */
+.card {
+  width: 100%;
+  max-width: 52.3rem;
+  background: var(--laranja);
+  border-radius: 2rem;
+  padding: 2.2rem 5.2rem 3rem;
+  display: flex;
+  flex-direction: column;
+}
+
+.card__titulo {
+  font-size: 2.2rem;
+  font-weight: 700;
+  line-height: 1.25;
+  margin: 0 0 4.4rem -1.1rem; /* título um pouco à esquerda da linha, como no protótipo */
+}
+
+/* ====== Campo ====== */
+.campo {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+  border-bottom: 0.15rem solid var(--preto);
+  padding-bottom: 0.6rem;
+}
+
+.campo__icone {
+  width: 1.4rem;
+  height: 1.4rem;
+  flex-shrink: 0;
+  color: var(--preto);
+}
+
+.campo__label {
+  font-size: 1.5rem;
+  font-weight: 500;
+  white-space: nowrap;
+}
+
+.campo__input {
+  flex: 1;
+  min-width: 0;
+  border: none;
+  outline: none;
+  background: transparent;
+  font-family: var(--fonte);
+  font-size: 1.5rem;
+  color: var(--preto);
+}
+
+.campo:focus-within {
+  border-bottom-width: 0.25rem;
+}
+
+.campo.invalido {
+  border-bottom-color: var(--erro);
+}
+
+.campo__input:-webkit-autofill {
+  -webkit-box-shadow: 0 0 0 100px var(--laranja) inset;
+  -webkit-text-fill-color: var(--preto);
+}
+
+.erro {
+  min-height: 1.6rem;
+  margin: 0.4rem 0 0.8rem;
+  font-size: 1.1rem;
+  font-weight: 600;
+  color: var(--erro);
+}
+
+/* ====== Botão (âncora) ====== */
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-family: var(--fonte);
+  font-weight: 700;
+  text-decoration: none;
+  cursor: pointer;
+  transition: transform 0.15s ease, filter 0.15s ease;
+}
+
+.btn:hover {
+  filter: brightness(0.92);
+  transform: translateY(-1px);
+}
+
+.btn:active {
+  transform: translateY(0);
+}
+
+.btn:focus-visible,
+.link-cadastro:focus-visible,
+.logo-link:focus-visible {
+  outline: 2px solid var(--preto);
+  outline-offset: 2px;
+}
+
+.btn--continuar {
+  align-self: center;
+  width: 100%;
+  max-width: 35rem;
+  height: 2.8rem;
+  border-radius: 1.2rem;
+  font-size: 1.2rem;
+  background: var(--cinza-botao);
+  color: var(--preto);
+}
+
+/* ====== Texto de cadastro ====== */
+.card__cadastro {
+  margin-top: 1.6rem;
+  text-align: center;
+  font-size: 1.1rem;
+  font-weight: 500;
+}
+
+.link-cadastro {
+  color: var(--azul-link);
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.link-cadastro:hover {
+  text-decoration: underline;
+}
+
+/* ====== Telas menores ====== */
+@media (max-width: 900px) {
+  html { font-size: 14px; }
+}
+
+@media (max-width: 560px) {
+  html { font-size: 12px; }
+
+  .card {
+    padding: 2rem 2.4rem 2.6rem;
+  }
+
+  .card__titulo {
+    margin-left: 0;
+  }
+}

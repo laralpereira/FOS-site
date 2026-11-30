@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Redefinir senha | Force One Sport</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="./redsenha-mail.css">
+
+</head>
+
+<body>
+
+  <main class="pagina">
+
+    <a href="../index.html" class="logo-link" aria-label="Force One Sport - página inicial">
+      <!-- Troque o caminho pelo nome real do arquivo exportado do Figma -->
+      <img src="../logo/logo.png" alt="Force One Sport" class="logo">
+    </a>
+
+    <form class="card" id="form-redefinir" autocomplete="off" novalidate>
+      <h1 class="card__titulo">Redefinir Senha</h1>
+
+      <div class="campo" id="campo-email">
+
+        <svg class="campo__icone" viewBox="0 0 24 24" aria-hidden="true">
+          <path d="M2 5h20v14H2z M2 6l10 7 10-7" fill="currentColor"/>
+          <path d="M2.5 6.2 12 13l9.5-6.8" fill="none" stroke="#FF8C00" stroke-width="1.6"/>
+        </svg>
+        <label for="email" class="campo__label">E-mail:</label>
+        <input type="email" id="email" name="email" class="campo__input" autocomplete="off" aria-describedby="erro-email">
+
+      </div>
+
+      <p class="erro" id="erro-email" role="alert"></p>
+
+      <!-- Âncoras: ajuste os href quando ligar as páginas -->
+      <a href="../redefinir-senha-msg/redsenha-msg.html" class="btn btn--continuar" id="btn-continuar">Continuar</a>
+
+      <p class="card__cadastro">
+        Não possui login?
+        <a href="../email-cadastro/email-cad.html" class="link-cadastro" id="link-cadastro">Cadastre-se!</a>
+      </p>
+    </form>
+
+  </main>
+
+  <script src="./redsenha-mail.js"></script>
+</body>
+</html>
