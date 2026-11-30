@@ -1,0 +1,361 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Home | Force One Sports</title>
+
+    <link rel="stylesheet" href="./home.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="faixa-promocao">
+        <p>Até 70% OFF na primeira compra!</p>
+    </div>
+
+    <header id="topo">
+
+        <nav class="navegacao">
+
+            <img src="./img/logo.png" alt="logo">
+
+            <form class="pesquisa" id="form-pesquisa" role="search" autocomplete="off">
+                <button type="submit" class="btn-pesquisa" aria-label="Pesquisar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <input type="search" id="campo-pesquisa" placeholder="Buscar..." aria-label="Buscar produtos">
+            </form>
+
+            <div class="icones">
+                <a href="../favoritos/favoritos.html" aria-label="Favoritos">
+                    <i class="fa-solid fa-heart coracao"></i>
+                </a>
+                <a href="../carrinho/carrinho.html" aria-label="Carrinho">
+                    <i class="fa-solid fa-cart-shopping carrinho"></i>
+                </a>
+                <a href="../perfil/perfil.html" aria-label="Meu perfil">
+                    <i class="fa-solid fa-user usuario"></i>
+                </a>
+            </div>
+
+            <div class="categorias">
+
+                <div class="categoria" id="cat-roupas" tabindex="0">
+                    <h3>Roupas</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+
+                    <ul class="submenu">
+                        <li><a href="#">Camisetas</a></li>
+                        <li><a href="#">Blusas</a></li>
+                        <li><a href="#">Calças</a></li>
+                        <li><a href="#">Shorts</a></li>
+                        <li><a href="#">Jaquetas</a></li>
+                    </ul>
+                </div>
+
+                <div class="categoria" id="cat-sapatos" tabindex="0">
+                    <h3>Sapatos</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+
+                    <ul class="submenu">
+                        <li><a href="#">Tênis</a></li>
+                        <li><a href="#">Chuteiras</a></li>
+                        <li><a href="#">Sandálias</a></li>
+                        <li><a href="#">Botas</a></li>
+                    </ul>
+                </div>
+
+                <div class="categoria" id="cat-acessorios" tabindex="0">
+                    <h3>Acessórios</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+
+                    <ul class="submenu">
+                        <li><a href="#">Bonés</a></li>
+                        <li><a href="#">Mochilas</a></li>
+                        <li><a href="#">Meias</a></li>
+                        <li><a href="#">Luvas</a></li>
+                    </ul>
+                </div>
+
+                <div class="categoria" id="cat-equipamentos" tabindex="0">
+                    <h3>Equipamentos</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+
+                    <ul class="submenu">
+                        <li><a href="#">Bolas</a></li>
+                        <li><a href="#">Garrafas</a></li>
+                        <li><a href="#">Caneleiras</a></li>
+                        <li><a href="#">Halteres</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <i class="fa-solid fa-bars menu"></i>
+
+        </nav>
+
+    </header>
+
+    <aside class="menu-lateral" id="menu-lateral">
+
+        <button class="fechar-menu" id="fechar-menu">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="usuario-menu">
+            <i class="fa-solid fa-user"></i>
+            <span>Olá, faça seu login!</span>
+        </div>
+
+        <nav class="opcoes-menu">
+
+            <a href="../perfil/perfil.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Meu perfil
+            </a>
+
+            <a href="../meus pedidos/pedidos.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Meus pedidos
+            </a>
+
+            <a href="../endereços/enderecos.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Meus endereços
+            </a>
+
+            <a href="../favoritos/favoritos.html">
+               <i class="fa-solid fa-chevron-down"></i>
+               Favoritos
+            </a>
+
+            <a href="../carrinho/carrinho.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Carrinho
+            </a>
+
+            <a href="../contato/contato.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Contato
+            </a>
+
+        </nav>
+
+
+        <div class="ajuda-menu">
+
+            <a href="../contato/contato.html">
+                <i class="fa-solid fa-circle-question"></i>
+                Ajuda
+            </a>
+
+            <a href="../index.html" id="sair-menu">
+               <i class="fa-solid fa-circle-arrow-right"></i>
+               Sair
+            </a>
+
+        </div>
+
+    </aside>
+
+    <main>
+
+    <!-- CARROSSEL DE BANNERS -->
+    <section class="carrossel" id="carrossel" aria-roledescription="carrossel" aria-label="Banners em destaque">
+
+      <div class="slides" id="slides">
+
+        <div class="slide" role="group" aria-roledescription="slide" aria-label="1 de 2">
+          <img src="./img/banner1.png" alt="Force One Sport - nova coleção">
+        </div>
+
+        <div class="slide" role="group" aria-roledescription="slide" aria-label="2 de 2">
+          <img src="./img/banner2.png" alt="Até 70% OFF na primeira compra">
+        </div>
+
+      </div>
+
+      <button class="seta-banner anterior" id="anterior" aria-label="Banner anterior">
+        <i class="fa-solid fa-chevron-left"></i>
+      </button>
+
+      <button class="seta-banner proximo" id="proximo" aria-label="Próximo banner">
+        <i class="fa-solid fa-chevron-right"></i>
+      </button>
+
+      <div class="pontos" id="pontos" role="tablist" aria-label="Escolher banner">
+        <button class="ponto ativo" role="tab" aria-selected="true" aria-label="Banner 1"></button>
+        <button class="ponto" role="tab" aria-selected="false" aria-label="Banner 2"></button>
+      </div>
+
+    </section>
+
+    <!-- PRODUTOS MAIS VENDIDOS -->
+    <section class="secao" id="mais-vendidos">
+
+      <h2 class="titulo-secao">Produtos mais vendidos:</h2>
+
+      <div class="produtos">
+
+        <article class="card-produto">
+
+          <div class="foto">
+            <a href="../produto/produto.html" class="link-foto" aria-label="Ver Tênis Nike Air Max Plus">
+              <img src="./img/tenis.JPG" alt="Tênis Nike Air Max Plus">
+            </a>
+            <button class="favorito" aria-label="Favoritar Tênis Nike Air Max Plus" aria-pressed="false">
+              <i class="fa-solid fa-heart"></i>
+            </button>
+          </div>
+
+          <h3>Tênis Nike Air Max Plus</h3>
+
+          <div class="rodape-card">
+            <span class="preco">R$ 414,00</span>
+            <button class="comprar" aria-label="Adicionar ao carrinho">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+          </div>
+
+        </article>
+
+        <article class="card-produto">
+
+          <div class="foto">
+            <img src="./img/azuka.JPG" alt="Jaqueta Azuka">
+            <button class="favorito" aria-label="Favoritar Jaqueta Azuka" aria-pressed="false">
+              <i class="fa-solid fa-heart"></i>
+            </button>
+          </div>
+
+          <h3>Jaqueta Azuka</h3>
+
+          <div class="rodape-card">
+            <span class="preco">R$ 249,86</span>
+            <button class="comprar" aria-label="Adicionar ao carrinho">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+          </div>
+
+        </article>
+
+        <article class="card-produto">
+
+          <div class="foto">
+            <img src="./img/fone.JPG" alt="Fone Bluetooth Redmi">
+            <button class="favorito" aria-label="Favoritar Fone Bluetooth Redmi" aria-pressed="false">
+              <i class="fa-solid fa-heart"></i>
+            </button>
+          </div>
+
+          <h3>Fone Bluetooth Redmi</h3>
+
+          <div class="rodape-card">
+            <span class="preco">R$ 310,25</span>
+            <button class="comprar" aria-label="Adicionar ao carrinho">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+          </div>
+
+        </article>
+
+        <article class="card-produto">
+
+          <div class="foto">
+            <img src="./img/relogio.JPG" alt="Smart Watch Samsung">
+            <button class="favorito" aria-label="Favoritar Smart Watch Samsung" aria-pressed="false">
+              <i class="fa-solid fa-heart"></i>
+            </button>
+          </div>
+
+          <h3>Smart Watch Samsung</h3>
+
+          <div class="rodape-card">
+            <span class="preco">R$ 245,25</span>
+            <button class="comprar" aria-label="Adicionar ao carrinho">
+              <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+          </div>
+
+        </article>
+
+        <!-- aparece só quando a pesquisa não encontra nada -->
+        <p class="sem-resultado" id="sem-resultado" hidden>Nenhum produto encontrado.</p>
+
+      </div>
+
+    </section>
+
+    <!-- NAVEGUE POR MARCAS -->
+    <section class="secao" id="marcas">
+
+      <h2 class="titulo-secao">Navegue por marcas:</h2>
+
+      <div class="marcas">
+
+        <a href="#" class="marca" aria-label="Ver produtos Nike">
+          <img src="./img/nike.png" alt="Nike">
+        </a>
+
+        <a href="#" class="marca" aria-label="Ver produtos Adidas">
+          <img src="./img/adidas.png" alt="Adidas">
+        </a>
+
+        <a href="#" class="marca" aria-label="Ver produtos Puma">
+          <img src="./img/puma.png" alt="Puma">
+        </a>
+
+      </div>
+
+    </section>
+
+  </main>
+
+    <footer id="rodape-site">
+
+        <div class="rodape">
+
+            <div class="atendimento">
+
+                <h2 class="titulo-atendimento">Central de atendimento:</h2>
+                <a href="../contato/contato.html" class="btn-duvidas">Tire suas dúvidas</a>
+
+                <h2 class="titulo-atendimento">Central de vendas:</h2>
+                <p class="telefone">(11) 3028-5355</p>
+
+            </div>
+
+            <div class="redes-sociais">
+                <i class="fa-brands fa-instagram rede instagram"></i>
+                <i class="fa-brands fa-twitter rede twitter"></i>
+                <i class="fa-brands fa-facebook-f rede facebook"></i>
+                <i class="fa-brands fa-tiktok rede tiktok"></i>
+            </div>
+
+            <div class="aplicativo">
+
+                <i class="fa-solid fa-mobile-screen-button icone-app"></i>
+
+                <div class="texto-app">
+                    <h2>App Force One Sports</h2>
+                    <p>Conheça as vantagens</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="direitos">
+            <p>© Force One Sports 2026</p>
+        </div>
+
+    </footer>
+
+    <script src="./home.js"></script>
+
+</body>
+</html>
