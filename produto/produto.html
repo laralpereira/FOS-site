@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tênis | Force One Sports</title>
+
+    <link rel="stylesheet" href="./produto.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+    <div class="faixa-promocao">
+        <p>Até 70% OFF na primeira compra!</p>
+    </div>
+
+    <header id="topo">
+
+        <nav class="navegacao">
+
+           <a href="../home/home.html" class="logo-link" aria-label="Ir para a página inicial">
+           <img src="./img/logo.png" alt="logo">
+           </a>
+           
+            <form class="pesquisa" id="form-pesquisa" role="search" autocomplete="off">
+                <button type="submit" class="btn-pesquisa" aria-label="Pesquisar">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </button>
+                <input type="search" id="campo-pesquisa" placeholder="Buscar..." aria-label="Buscar produtos">
+            </form>
+
+            <div class="icones">
+                <a href="../favoritos/favoritos.html" aria-label="Favoritos">
+                    <i class="fa-solid fa-heart coracao"></i>
+                </a>
+                <a href="../carrinho/carrinho.html" aria-label="Carrinho">
+                    <i class="fa-solid fa-cart-shopping carrinho"></i>
+                </a>
+                <a href="../perfil/perfil.html" aria-label="Meu perfil">
+                    <i class="fa-solid fa-user usuario"></i>
+                </a>
+            </div>
+
+            <div class="categorias">
+
+                <div class="categoria" id="cat-roupas" tabindex="0">
+                    <h3>Roupas</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+
+                    <ul class="submenu">
+                        <li><a href="#">Camisetas</a></li>
+                        <li><a href="#">Blusas</a></li>
+                        <li><a href="#">Calças</a></li>
+                        <li><a href="#">Shorts</a></li>
+                        <li><a href="#">Jaquetas</a></li>
+                    </ul>
+                </div>
+
+                <div class="categoria" id="cat-sapatos" tabindex="0">
+                    <h3>Sapatos</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+
+                    <ul class="submenu">
+                        <li><a href="#">Tênis</a></li>
+                        <li><a href="#">Chuteiras</a></li>
+                        <li><a href="#">Sandálias</a></li>
+                        <li><a href="#">Botas</a></li>
+                    </ul>
+                </div>
+
+                <div class="categoria" id="cat-acessorios" tabindex="0">
+                    <h3>Acessórios</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+
+                    <ul class="submenu">
+                        <li><a href="#">Bonés</a></li>
+                        <li><a href="#">Mochilas</a></li>
+                        <li><a href="#">Meias</a></li>
+                        <li><a href="#">Luvas</a></li>
+                    </ul>
+                </div>
+
+                <div class="categoria" id="cat-equipamentos" tabindex="0">
+                    <h3>Equipamentos</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+
+                    <ul class="submenu">
+                        <li><a href="#">Bolas</a></li>
+                        <li><a href="#">Garrafas</a></li>
+                        <li><a href="#">Caneleiras</a></li>
+                        <li><a href="#">Halteres</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <i class="fa-solid fa-bars menu"></i>
+
+        </nav>
+
+    </header>
+
+    <aside class="menu-lateral" id="menu-lateral">
+
+        <button class="fechar-menu" id="fechar-menu">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="usuario-menu">
+            <i class="fa-solid fa-user"></i>
+            <span>Olá, faça seu login!</span>
+        </div>
+
+        <nav class="opcoes-menu">
+
+            <a href="../perfil/perfil.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Meu perfil
+            </a>
+
+            <a href="../meus pedidos/pedidos.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Meus pedidos
+            </a>
+
+            <a href="../endereços/enderecos.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Meus endereços
+            </a>
+
+            <a href="../favoritos/favoritos.html">
+               <i class="fa-solid fa-chevron-down"></i>
+               Favoritos
+            </a>
+
+            <a href="../carrinho/carrinho.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Carrinho
+            </a>
+
+            <a href="../contato/contato.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Contato
+            </a>
+
+        </nav>
+
+
+        <div class="ajuda-menu">
+
+            <a href="../contato/contato.html">
+                <i class="fa-solid fa-circle-question"></i>
+                Ajuda
+            </a>
+
+            <a href="../index.html" id="sair-menu">
+               <i class="fa-solid fa-circle-arrow-right"></i>
+               Sair
+            </a>
+
+        </div>
+
+    </aside>
+
+    <main class="pagina-produto">
+
+    <!-- INFORMAÇÕES DO PRODUTO -->
+    <section class="produto">
+
+        <!-- FOTOS -->
+        <div class="galeria-produto">
+
+            <img src="./img/tenis.JPG"
+                 alt="Tênis Nike Air Feminino"
+                 class="foto-principal">
+
+            <div class="miniaturas">
+                <img src="./img/tenis.JPG" alt="Foto 1">
+                <img src="./img/tenis2.JPG" alt="Foto 2">
+                <img src="./img/tenis3.JPG" alt="Foto 3">
+                <img src="./img/tenis4.JPG" alt="Foto 4">
+            </div>
+
+        </div>
+
+        <!-- DETALHES -->
+        <div class="detalhes-produto">
+
+            <h2>Tênis Nike Air Fem.</h2>
+
+            <div class="estrelas">
+                ★★★★★
+            </div>
+
+            <p class="avaliacao-link">Ver avaliações</p>
+
+            <!-- CORES -->
+            <div class="opcao-produto">
+                <p class="rotulo-opcao">
+                    <strong>Cor:</strong>
+                    <span id="cor-escolhida">Branca</span>
+                </p>
+
+                <div class="cores" role="group" aria-label="Escolher cor">
+                    <button type="button" class="cor branca selecionada" data-cor="Branca" aria-label="Branca" aria-pressed="true"></button>
+                    <button type="button" class="cor preta" data-cor="Preta" aria-label="Preta" aria-pressed="false"></button>
+                    <button type="button" class="cor cinza" data-cor="Cinza" aria-label="Cinza" aria-pressed="false"></button>
+                    <button type="button" class="cor azul" data-cor="Azul" aria-label="Azul" aria-pressed="false"></button>
+                    <button type="button" class="cor laranja" data-cor="Laranja" aria-label="Laranja" aria-pressed="false"></button>
+                </div>
+            </div>
+
+            <!-- TAMANHOS -->
+            <div class="opcao-produto">
+                <p class="rotulo-opcao">
+                    <strong>Tamanho:</strong>
+                    <span id="tamanho-escolhido"></span>
+                </p>
+
+                <div class="tamanhos" id="tamanhos" role="group" aria-label="Escolher tamanho">
+                    <button type="button" data-tamanho="34" aria-pressed="false">34</button>
+                    <button type="button" data-tamanho="35" aria-pressed="false">35</button>
+                    <button type="button" data-tamanho="36" aria-pressed="false">36</button>
+                    <button type="button" data-tamanho="37" aria-pressed="false">37</button>
+                    <button type="button" data-tamanho="38" aria-pressed="false">38</button>
+                </div>
+
+                <p class="erro" id="erro-tamanho" role="alert"></p>
+            </div>
+
+            <!-- FRETE -->
+            <form class="calcular-frete" id="form-frete" autocomplete="off" novalidate>
+                <label for="cep">Calcular frete:</label>
+
+                <div class="linha-frete">
+                    <input type="text" id="cep" inputmode="numeric" placeholder="00000-000" maxlength="9">
+                    <button type="submit" class="btn-calcular">Calcular</button>
+                </div>
+
+                <p class="erro" id="erro-cep" role="alert"></p>
+
+                <ul class="resultado-frete" id="resultado-frete" hidden></ul>
+            </form>
+
+            <h2 class="preco-produto">R$ 414,00</h2>
+
+            <button type="button" class="btn-produto btn-carrinho" id="btn-adicionar">
+                Adicionar ao carrinho
+                <i class="fa-solid fa-cart-shopping"></i>
+            </button>
+
+            <button type="button" class="btn-produto btn-favoritos">
+                Adicionar aos favoritos
+                <i class="fa-solid fa-heart"></i>
+            </button>
+
+        </div>
+
+    </section>
+
+    <!-- DESCRIÇÃO -->
+    <section class="descricao-produto">
+
+        <h3>Descrição:</h3>
+
+        <p>
+            Tênis Nike Air feminino, confortável e estiloso.
+            Ideal para treinos e uso no dia a dia. Garanta já o seu!
+        </p>
+
+    </section>
+
+    <!-- INFORMAÇÕES DE COMPRA -->
+    <section class="informacoes-compra">
+
+        <div class="info">
+            <i class="fa-regular fa-credit-card"></i>
+            <strong>Pagamento:</strong>
+            <p>Pix, cartão de crédito e débito</p>
+        </div>
+
+        <div class="info">
+            <i class="fa-regular fa-calendar-days"></i>
+            <strong>Parcelamento:</strong>
+            <p>Até 6x sem juros</p>
+        </div>
+
+        <div class="info">
+            <i class="fa-solid fa-box"></i>
+            <strong>Disponibilidade:</strong>
+            <p>Em estoque</p>
+        </div>
+
+        <div class="info">
+            <i class="fa-solid fa-truck"></i>
+            <strong>Envio:</strong>
+            <p>Consulte o prazo pelo CEP</p>
+        </div>
+
+    </section>
+
+    <!-- AVALIAÇÕES -->
+    <section class="avaliacoes-produto">
+
+        <h3>Avaliações dos clientes:</h3>
+
+        <div class="conteudo-avaliacoes">
+
+            <!-- NOTAS -->
+            <div class="notas">
+
+                <div class="linha-nota">
+                    <strong>5</strong>
+                    <span>★</span>
+                    <div class="barra"><div class="barra-preenchida nota-5"></div></div>
+                </div>
+
+                <div class="linha-nota">
+                    <strong>4</strong>
+                    <span>★</span>
+                    <div class="barra"><div class="barra-preenchida nota-4"></div></div>
+                </div>
+
+                <div class="linha-nota">
+                    <strong>3</strong>
+                    <span>★</span>
+                    <div class="barra"><div class="barra-preenchida nota-3"></div></div>
+                </div>
+
+                <div class="linha-nota">
+                    <strong>2</strong>
+                    <span>★</span>
+                    <div class="barra"><div class="barra-preenchida nota-2"></div></div>
+                </div>
+
+                <div class="linha-nota">
+                    <strong>1</strong>
+                    <span>★</span>
+                    <div class="barra"><div class="barra-preenchida nota-1"></div></div>
+                </div>
+
+            </div>
+
+            <!-- COMENTÁRIOS -->
+            <div class="comentarios">
+
+                <div class="comentario">
+                    <i class="fa-solid fa-circle-user"></i>
+
+                    <div>
+                        <strong>Ana Souza</strong>
+                        <div class="estrelas">★★★★★</div>
+                        <p>Adorei o tênis! É confortável, bonito e chegou tudo certinho.</p>
+                    </div>
+                </div>
+
+                <div class="comentario">
+                    <i class="fa-solid fa-circle-user"></i>
+
+                    <div>
+                        <strong>Lucas Oliveira</strong>
+                        <div class="estrelas">★★★★★</div>
+                        <p>Ótimo produto e muito confortável. Gostei bastante da compra!</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    </main>
+
+    <!-- NOTIFICAÇÃO: PRODUTO ADICIONADO AO CARRINHO -->
+    <div class="notificacao-carrinho" id="notificacao-carrinho" role="status" aria-live="polite" hidden>
+
+        <button type="button" class="notificacao-fechar" id="fechar-notificacao" aria-label="Fechar aviso">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="notificacao-topo">
+            <h4 id="notificacao-titulo">Produto adicionado ao carrinho!</h4>
+            <a href="../carrinho/carrinho.html" class="notificacao-ver">
+                ver <i class="fa-solid fa-chevron-right"></i>
+            </a>
+        </div>
+
+        <div class="notificacao-item">
+            <img src="./img/tenis.JPG" alt="" id="notificacao-imagem">
+
+            <div class="notificacao-dados">
+                <p class="notificacao-nome" id="notificacao-nome"></p>
+                <p class="notificacao-detalhes" id="notificacao-detalhes"></p>
+                <span class="notificacao-preco" id="notificacao-preco"></span>
+            </div>
+        </div>
+
+        <div class="notificacao-subtotal">
+            <span>Subtotal (<span id="notificacao-unidades">1 unidade</span>)</span>
+            <strong id="notificacao-total"></strong>
+        </div>
+
+        <!-- Âncora: ajuste o href se a página de finalizar for outra
+             (ex.: ../finalizar pagamentos/finalizar-pagamentos.html) -->
+        <a href="../finalizar%20tenis/finalizar-tenis.html" class="notificacao-finalizar">Finalizar compra</a>
+
+    </div>
+
+    <footer id="rodape-site">
+
+        <div class="rodape">
+
+            <div class="atendimento">
+
+                <h2 class="titulo-atendimento">Central de atendimento:</h2>
+                <a href="../contato/contato.html" class="btn-duvidas">Tire suas dúvidas</a>
+
+                <h2 class="titulo-atendimento">Central de vendas:</h2>
+                <p class="telefone">(11) 3028-5355</p>
+
+            </div>
+
+            <div class="redes-sociais">
+                <i class="fa-brands fa-instagram rede instagram"></i>
+                <i class="fa-brands fa-twitter rede twitter"></i>
+                <i class="fa-brands fa-facebook-f rede facebook"></i>
+                <i class="fa-brands fa-tiktok rede tiktok"></i>
+            </div>
+
+            <div class="aplicativo">
+
+                <i class="fa-solid fa-mobile-screen-button icone-app"></i>
+
+                <div class="texto-app">
+                    <h2>App Force One Sports</h2>
+                    <p>Conheça as vantagens</p>
+                </div>
+
+            </div>
+
+        </div>
+
+        <div class="direitos">
+            <p>© Force One Sports 2026</p>
+        </div>
+
+    </footer>
+
+    <script src="./produto.js"></script>
+
+
+</body>
+</html>
