@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Meus Pedidos | Force One Sports</title>
+
+  <link rel="stylesheet" href="./pedidos.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+  <div class="faixa-promocao">
+        <p>Até 70% OFF na primeira compra!</p>
+  </div>
+
+  <header id="topo">
+
+        <nav class="navegacao">
+
+            <a href="../home/home.html" class="logo-link" aria-label="Ir para a página inicial">
+            <img src="./imagens/logo.png" alt="logo">
+            </a>
+
+            <div class="pesquisa">
+                <i class="fa-solid fa-magnifying-glass"></i>
+                <p>Buscar...</p>
+            </div>
+
+            <div class="icones">
+                <i class="fa-solid fa-heart coracao"></i>
+                <i class="fa-solid fa-cart-shopping sacola"></i>
+                <i class="fa-solid fa-user usuario"></i>
+            </div>
+
+            <div class="categorias">
+
+                <div class="categoria" id="cat-roupas">
+                    <h3>Roupas</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+                </div>
+
+                <div class="categoria" id="cat-sapatos">
+                    <h3>Sapatos</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+                </div>
+
+                <div class="categoria" id="cat-acessorios">
+                    <h3>Acessórios</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+                </div>
+
+                <div class="categoria" id="cat-equipamentos">
+                    <h3>Equipamentos</h3>
+                    <i class="fa-solid fa-chevron-down seta"></i>
+                </div>
+
+            </div>
+
+            <i class="fa-solid fa-bars menu"></i>
+
+            
+
+        </nav>
+
+    </header>
+
+  <aside class="menu-lateral" id="menu-lateral">
+
+        <button class="fechar-menu" id="fechar-menu">
+            <i class="fa-solid fa-xmark"></i>
+        </button>
+
+        <div class="usuario-menu">
+            <i class="fa-solid fa-user"></i>
+            <span>Olá, faça seu login!</span>
+        </div>
+
+        <nav class="opcoes-menu">
+
+            <a href="../perfil/perfil.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Meu perfil
+            </a>
+
+            <a href="../meus pedidos/pedidos.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Meus pedidos
+            </a>
+
+            <a href="../endereços/enderecos.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Meus endereços
+            </a>
+
+            <a href="../favoritos/favoritos.html">
+               <i class="fa-solid fa-chevron-down"></i>
+               Favoritos
+            </a>
+
+            <a href="../carrinho/carrinho.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Carrinho
+            </a>
+
+            <a href="../contato/contato.html">
+                <i class="fa-solid fa-chevron-down"></i>
+                Contato
+            </a>
+
+        </nav>
+
+    
+        <div class="ajuda-menu">
+
+            <a href="../contato/contato.html">
+                <i class="fa-solid fa-circle-question"></i>
+                Ajuda
+            </a>
+
+            <a href="../index.html" id="sair-menu">
+               <i class="fa-solid fa-circle-arrow-right"></i>
+               Sair
+            </a>
+
+        </div>
+
+  </aside>
+
+  <section id="pedidos">
+ 
+        <i class="fa-solid fa-box caixa"></i>
+        <h1 class="titulo-pagina">Meus pedidos</h1>
+ 
+  </section>
+
+  <div class="container">
+
+    <div class="conteudo">
+
+        <!-- RESUMO DO PEDIDO -->
+        <div class="resumo">
+
+            <div class="produto">
+
+                <img src="./imagens/calçaneymar.png" alt="Calça Puma">
+
+                <div class="produto-info">
+                    <h4>Calça Puma Neymar JR.</h4>
+                    <p>A calça Puma do jogador Neymar Jr. é ideal para treinos ou para o dia a dia. Conforto e estilo!</p>
+                    <div class="preco">R$145,99</div>
+                </div>
+
+            </div>
+
+            <div class="produto">
+
+                <img src="./imagens/fone.png" alt="Fone Bluetooth">
+
+                <div class="produto-info">
+                    <h4>Fone Bluetooth Redmi</h4>
+                    <p>O Fone Bluetooth Redmi é compacto, confortável e ideal para música, vídeos e chamadas.</p>
+                    <div class="preco">R$310,95</div>
+                </div>
+
+            </div>
+
+            <div class="valores">
+              
+                <div class="linha">
+                    <span>Subtotal</span>
+                    <span>R$310,95</span>
+                </div>
+
+                <div class="linha">
+                    <span>Frete</span>
+                    <span>R$06,75</span>
+                </div>
+
+                <div class="linha">
+                    <span>Descontos</span>
+                    <span>R$00,00</span>
+                </div>
+
+                <div class="linha">
+                    <span>Taxas adicionais</span>
+                    <span>R$00,00</span>
+                </div>
+            </div>
+
+            <div class="total">
+                <span>Total</span>
+                <span>R$463,69</span>
+            </div>
+
+        </div>
+
+        <!-- STATUS DE ENTREGA -->
+        <div class="status">
+
+            <h3>Status de entrega</h3>
+
+            <div class="etapas">
+
+                <div class="etapa">
+                    <div class="numero concluido">1</div>
+                    <span>Aprovar pagamento</span>
+                </div>
+
+                <div class="etapa">
+                    <div class="numero">2</div>
+                    <span>Separar</span>
+                </div>
+
+                <div class="etapa">
+                    <div class="numero">3</div>
+                    <span>Faturar</span>
+                </div>
+
+                <div class="etapa">
+                    <div class="numero">4</div>
+                    <span>Despachar</span>
+                </div>
+
+                <div class="etapa">
+                    <div class="numero">5</div>
+                    <span>Entregue</span>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+    <!-- INFORMAÇÕES INFERIORES -->
+    <div class="inferior">
+
+        <div class="caixa">
+            <p>Forma de pagamento</p>
+            <hr>
+            <p>Preço</p>
+            <hr>
+            <p>Já foi pago</p>
+        </div>
+
+        <div class="caixa">
+            <p>Frete</p>
+            <br>
+            <p>Embarque</p>
+            <p>Entregue</p>
+        </div>
+
+        <div class="links">
+            <h3>Link de status do pedido</h3>
+
+            <button class="botao pedido"
+                onclick="window.open('#', '_blank')">
+                Abrir status do pedido
+            </button>
+
+            <button class="botao whatsapp"
+                onclick="window.open('https://wa.me/', '_blank')">
+                Enviar por whatsapp <i class="fa-brands fa-whatsapp"></i>
+            </button>
+        </div>
+
+    </div>
+
+  </div>
+
+  <footer id="rodape-site">
+ 
+        <div class="rodape">
+ 
+            <div class="atendimento">
+ 
+                <h2 class="titulo-atendimento">Central de atendimento:</h2>
+                <button class="btn-duvidas">Tire suas dúvidas</button>
+ 
+                <h2 class="titulo-atendimento">Central de vendas:</h2>
+                <p class="telefone">(11) 3028-5355</p>
+ 
+            </div>
+ 
+            <div class="redes-sociais">
+                <i class="fa-brands fa-instagram rede instagram"></i>
+                <i class="fa-brands fa-twitter rede twitter"></i>
+                <i class="fa-brands fa-facebook-f rede facebook"></i>
+                <i class="fa-brands fa-tiktok rede tiktok"></i>
+            </div>
+ 
+            <div class="aplicativo">
+ 
+                <i class="fa-solid fa-mobile-screen-button icone-app"></i>
+ 
+                <div class="texto-app">
+                    <h2>App Force One Sports</h2>
+                    <p>Conheça as vantagens</p>
+                </div>
+ 
+            </div>
+ 
+        </div>
+ 
+        <div class="direitos">
+            <p>© Force One Sports 2026</p>
+        </div>
+ 
+  </footer>
+
+  <script src="./pedidos.js"></script>
+
+</body>
+
+</html>
